@@ -1,0 +1,4 @@
+Merida chess pieces, by Armando Hernandez Marroquin.
+Licensed under the GNU GPL, version 2 or later, and used here under version 3 (full text in stockfish.txt).
+Modified for this site: colors, outlines and small sizes.
+Source drawings: merida-source/ in this folder.
